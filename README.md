@@ -11,6 +11,11 @@
 
 An Android TV / Google TV app for watching video, listening to music and viewing photos straight from a NAS over SMB (Windows / Samba / TrueNAS / Synology shares) or WebDAV. It also reads USB drives. It has no cloud, no accounts, no media scanning and no metadata scraping: you browse folders and press play, and everything plays inside the app.
 
+> [!TIP]
+> **Help get NAS Player onto Google Play.** It's in a closed test and needs 12 testers for 14 days before it can go public.
+> 1. Join the [nasplayer-testers Google Group](https://groups.google.com/g/nasplayer-testers) using the Google account your TV is signed in with. It sends no email.
+> 2. Open [the Play testing page](https://play.google.com/apps/testing/me.stephanis.nasplayer), click **Become a tester**, then install it from the Play Store on your TV.
+
 <p align="center">
   <img src="docs/screenshots/01-home.png" alt="Home screen with Continue watching and saved sources" width="80%">
 </p>
